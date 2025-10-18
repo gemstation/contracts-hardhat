@@ -1,11 +1,25 @@
-require("dotenv").config();
+import "dotenv/config";
 import type { HardhatUserConfig } from "hardhat/config";
-import "@nomicfoundation/hardhat-toolbox";
+import "@nomicfoundation/hardhat-ethers";
+import "@nomicfoundation/hardhat-ignition-ethers";
+import "@nomicfoundation/hardhat-verify";
 
 const config: HardhatUserConfig = {
-  solidity: "0.8.21",
+  paths: {
+    sources: ['contracts', 'lib'],
+  },
+  solidity: {
+    version: '0.8.21',
+    settings: {
+      optimizer: {
+        enabled: true,
+        runs: 200
+      }
+    }
+  },
   networks: {
     base_sepolia: {
+      type: 'http',
       url: 'https://sepolia.base.org',
     }
   },

@@ -1,8 +1,9 @@
 {
   "name": "@gemstation/contracts-hardhat",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Gemforge diamond standard contracts scaffolding using Hardhat.",
   "license": "MIT",
+  "type": "module",
   "scripts": {
     "prepare": "husky install && npx husky add .husky/commit-msg 'npx commitlint --edit $1'",
     "prettify": "prettier --write .",
@@ -18,17 +19,23 @@
   "devDependencies": {
     "@commitlint/cli": "^17.2.0",
     "@commitlint/config-conventional": "^17.2.0",
-    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
-    "@types/node": "^18.16.16",
+    "@nomicfoundation/hardhat-ethers": "^4.0.0",
+    "@nomicfoundation/hardhat-ignition": "^3.0.0",
+    "@nomicfoundation/hardhat-ignition-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^3.0.0",
+    "@nomicfoundation/hardhat-verify": "^3.0.0",
+    "@types/node": "^20.0.0",
     "dotenv": "^16.3.1",
+    "ethers": "^6.4.0",
     "execa": "^8.0.1",
-    "gemforge": "^2.14.0",
-    "hardhat": "^2.22.13",
+    "gemforge": "^2.16.3",
+    "hardhat": "^3.0.7",
     "husky": "^8.0.2",
     "prettier": "^2.8.8",
     "solc": "^0.8.21",
     "solhint": "^3.3.7",
-    "ts-node": "^10.9.1"
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   },
   "commitlint": {
     "extends": [
